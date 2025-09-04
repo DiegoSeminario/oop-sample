@@ -6,9 +6,8 @@ public record Money
    public string Currency { get; init; }
    //// <summary>
    /// Creates a new instance of the <see cref="Money"/> Value Object.
-   /// 
    /// </summary>
-   /// <param name="amount">the monetary amount </param>
+   /// <param name="amount">the monetary amount</param>
    /// <exception cref="ArgumentException">Thrown when currency code is invalid.</exception>
    
    public Money (decimal amount, string currency)
